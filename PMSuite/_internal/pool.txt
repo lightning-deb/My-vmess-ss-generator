@@ -1,0 +1,6 @@
+# Paste your proxy links here, one per line.
+# Supported: trojan://, ss://, vmess://
+# Example:
+# trojan://password@host:443?sni=www.apple.com#MyNode
+# ss://base64cred@host:8388#MySS
+# vmess://base64json#MyVMess
